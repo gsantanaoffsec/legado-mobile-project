@@ -1,0 +1,31 @@
+{
+  "name": "legado",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/mobile",
+    "packages/core",
+    "packages/shared"
+  ],
+  "engines": {
+    "node": "24.22.3",
+    "npm": "11.6.2"
+  },
+  "packageManager": "npm@11.6.2",
+  "scripts": {
+    "dev": "npm run dev --workspace @legado/mobile",
+    "build:android": "npm run build:android --workspace @legado/mobile",
+    "bundle:android": "npm run bundle:android --workspace @legado/mobile",
+    "lint": "eslint . --max-warnings=0 && prettier --check .",
+    "format": "prettier --write .",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.15.0",
+    "prettier": "3.10.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Legado",
+    "slug": "legado",
+    "version": "0.1.0",
+    "scheme": "legado-dev",
+    "platforms": ["android"],
+    "android": {
+      "package": "io.github.gsantanaoffsec.legado",
+      "allowBackup": false
+    },
+    "plugins": ["expo-dev-client", "./plugins/with-offline-release.cjs"]
+  }
+}

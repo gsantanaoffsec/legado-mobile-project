@@ -1,0 +1,8 @@
+/Legado — Especificação Técnica (Android).md
+package-lock.json
+node_modules/
+.expo/
+dist/
+coverage/
+/apps/mobile/android/
+/apps/mobile/ios/
